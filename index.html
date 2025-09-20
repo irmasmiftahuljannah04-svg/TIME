@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Countdown + Overtime Firebase</title>
+  <link rel="stylesheet" href="style.css" />
+  
+  <!-- Firebase (Compat mode) -->
+  <script src="https://www.gstatic.com/firebasejs/10.5.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.5.0/firebase-database-compat.js"></script>
+</head>
+<body>
+  <h1>LOMBA HADROH</h1>
+  <div id="timer">00:00:00</div>
+
+  <div class="controls">
+    <label>Jam: <input type="number" id="setHours" min="0" value="0" /></label>
+    <label>Menit: <input type="number" id="setMinutes" min="0" value="5" /></label>
+    <label>Detik: <input type="number" id="setSeconds" min="0" value="0" /></label>
+    <br />
+    <button onclick="setTime()">Set</button>
+    <button onclick="startTimer()">Start</button>
+    <button onclick="pauseTimer()">Pause</button>
+    <button onclick="resetTimer()">Reset</button>
+    <button onclick="toggleFullScreen()">Full Screen</button>
+  </div>
+
+  <div class="relay-status">
+    <p>HIJAU: <span id="relay1">OFF</span></p>
+    <p>KUNING: <span id="relay2">OFF</span></p>
+    <p>MERAH: <span id="relay3">OFF</span></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
